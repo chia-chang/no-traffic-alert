@@ -8,6 +8,8 @@ This is the story of finding out why, building a replacement, and optimizing it 
 
 Three tabs: `1. Final`, `2. Rejected`, `3. Original`.
 
+→ [Full write-up on my portfolio](https://chia-chang.github.io/#/nta)
+
 ---
 
 ## The problem
